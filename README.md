@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="ativos/banner-manu.png.PNG"
-       width="100%"
-       alt="Manu - Japanese aesthetic"/>
+  <img src="assets/banner-manu.png.PNG" width="100%" alt="Manu - Japanese aesthetic"/>
 </div>
 
 <div align="center">
