@@ -21,12 +21,18 @@ Olá! Sou a Manu, estudante de Sistemas de Informação, apaixonada por tecnolog
 
 Atualmente, estou explorando o desenvolvimento Full Stack e construindo projetos que representam minha evolução na tecnologia.
 
-## 𝓐𝓽𝓾𝓪𝓵𝓶𝓮𝓷𝓽𝓮 🍃
 
-- 🌸 Aprimorando minhas habilidades em desenvolvimento.
-- ☘ Estudando fundamentos de Sistemas de Informação.
-- 🪷 Desenvolvendo projetos pessoais e acadêmicos.
-- 🌱 Buscando minha primeira oportunidade na área.
+<h2 align="left">🌿 Tecnologias & Ferramentas</h2>
+
+<h3>Conhecimentos</h3>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,figma" />
+
+<h3>Estou aprendendo</h3>
+
+<img src="https://skillicons.dev/icons?i=angular,react,nodejs,git,github" />
+
+<p><i>Aprendendo, praticando e evoluindo a cada projeto. 🌸</i></p>
 
 ---
 
