@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**mzzxnucode/mzzxnucode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 𝓜𝓪𝓷𝓾 ॐ
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 学び · aprender, criar e evoluir
+
+**Estudante de Sistemas de Informação**
+Desenvolvedora Full Stack em formação
+
+✿ ─────────────── ✿
+
+</div>
+
+## 𝓢𝓸𝓫𝓻𝓮 𝓶𝓲𝓶 🌿
+
+Olá! Sou a Manu, estudante de Sistemas de Informação, apaixonada por tecnologia, design e soluções que conectam pessoas, ideias e propósito.
+
+Atualmente, estou explorando o desenvolvimento Full Stack e construindo projetos que representam minha evolução na tecnologia.
+
+## 𝓐𝓽𝓾𝓪𝓵𝓶𝓮𝓷𝓽𝓮 🍃
+
+- 🌸 Aprimorando minhas habilidades em desenvolvimento.
+- ☘ Estudando fundamentos de Sistemas de Informação.
+- 🪷 Desenvolvendo projetos pessoais e acadêmicos.
+- 🌱 Buscando minha primeira oportunidade na área.
+
+---
+
+<div align="center">
+
+*"Growing through every line of code."*
+
+**Manu ॐ**
+
+</div>
