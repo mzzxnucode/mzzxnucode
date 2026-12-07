@@ -31,6 +31,7 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 
 ---
 
+
 <br clear="right"/>
 
 ## 🌸 Tecnologias e ferramentas
@@ -49,6 +50,7 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 > **No momento:** fortalecendo meus conhecimentos em Angular, desenvolvimento front-end e versionamento com Git/GitHub.
 
 ---
+
 
 ## 🌸 Projetos em destaque
 
