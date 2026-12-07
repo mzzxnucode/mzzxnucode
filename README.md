@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/banner-sakura-claro.jpg" alt="Hello, word!" width="100%">
+<img src="assets/banner-sakura-claro.jpeg" alt="Hello, word!" width="100%">
 
 # こんにちは! Hello, word! 🌸
 
