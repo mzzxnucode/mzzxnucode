@@ -8,8 +8,7 @@
 ### Ooi, meu nome é Manu! 👩🏻‍💻 — estudante de Sistemas de Informação e apaixonada por tecnologia e sempre em busca de novos conhecimentos.
 
 [![GitHub](https://img.shields.io/badge/GitHub-mzzxnucode-49332F?style=for-the-badge&logo=github&logoColor=F4EBDD)](https://github.com/mzzxnucode)
-![Status](https://img.shields.io/badge/Status-sempre%20aprendendo-B77D83?style=for-the-badge)
-![Made with](https://img.shields.io/badge/Made%20with-curiosity-E8B9BD?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-%20aprendendo-B77D83?style=for-the-badge)
 
 </div>
 
@@ -29,7 +28,6 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 - 💻 **Desenvolvimento:** Explorando HTML, CSS, JavaScript e Angular, sempre buscando aprender novas tecnologias.
 - 🚀 **Evolução constante:** Amo aprender, experimentar, desenvolver projetos e transformar conhecimento em soluções criativas.
 
-*Aprendendo, criando e evoluindo um commit de cada vez!* ♡
 
 <br clear="right"/>
 
