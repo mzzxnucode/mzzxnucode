@@ -15,7 +15,7 @@
 
 ---
 
-<img align="right" src="assets/avatar-principal.webp" width="260">
+<img align="right" src="assets/avatar-principal.jpeg" width="260">
 
 ## ✿ Sobre mim
 
@@ -46,13 +46,13 @@ Sou estudante de **Sistemas de Informação** e estou construindo minha jornada 
 
 ## ✿ Um pouco do meu universo
 
-<img src="assets/setup-desenvolvimento.webp" width="100%">
+<img src="assets/setup-desenvolvimento.jpeg" width="100%">
 
 Gosto de interfaces com personalidade, detalhes bem pensados e projetos que tenham propósito. Minha identidade visual mistura referências japonesas vintage, cerejeiras (*sakura*), pixel art e uma paleta acolhedora.
 
 <div align="center">
-  <img src="assets/stickers-personagem.webp" width="48%">
-  <img src="assets/personagem-tech.webp" width="48%">
+  <img src="assets/stickers-personagem.jpeg" width="48%">
+  <img src="assets/personagem-tech.jpeg" width="48%">
 </div>
 
 ## ✿ Projetos em destaque
@@ -72,7 +72,7 @@ Aqui vou reunir projetos acadêmicos, experimentos e aplicações que represente
 
 [![GitHub](https://img.shields.io/badge/MEU%20GITHUB-49332F?style=for-the-badge&logo=github&logoColor=F4EBDD)](https://github.com/mzzxnucode)
 
-<img src="assets/banner-sakura-escuro.jpg" width="100%">
+<img src="assets/banner-sakura-escuro.jpeg" width="100%">
 
 <sub>feito com ☕, código e flores de sakura 🌸</sub>
 
