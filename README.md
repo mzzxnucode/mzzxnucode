@@ -22,7 +22,7 @@ Desde criança, sempre tive muita curiosidade pelo mundo da tecnologia. Gostava 
 
 Hoje, como estudante de Sistemas de Informação, estou aprofundando meus conhecimentos, explorando novas tecnologias e descobrindo cada vez mais possibilidades dentro da programação. Meu objetivo é me tornar uma desenvolvedora Full Stack, unindo criatividade, lógica e tecnologia para criar experiências digitais que façam a diferença.
 
-Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafios e muito código! ♡
+Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafios e muito código!
 
 - 🎨 **Design & Estética:** Gosto muito da parte visual, da criatividade e de transformar ideias em interfaces bonitas e intuitivas.
 - 💻 **Desenvolvimento:** Explorando HTML, CSS, JavaScript e Angular, sempre buscando aprender novas tecnologias.
@@ -39,7 +39,6 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 ![CSS3](https://img.shields.io/badge/CSS3-B77D83?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-E8B9BD?style=flat-square&logo=javascript&logoColor=49332F)
 ![Angular](https://img.shields.io/badge/Angular-49332F?style=flat-square&logo=angular&logoColor=E8B9BD)
-![Figma](https://img.shields.io/badge/Figma-879078?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-B77D83?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-292323?style=flat-square&logo=github&logoColor=F4EBDD)
 
