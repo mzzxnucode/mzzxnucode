@@ -70,4 +70,3 @@ Aqui vou reunir projetos acadêmicos, experimentos e aplicações que represente
 <sub>feito com ☕, código e flores de sakura 🌸</sub>
 
 </div>
-```
