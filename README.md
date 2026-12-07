@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <img src="assets/banner-sakura-claro.jpeg" alt="Hello, word!" width="100%">
