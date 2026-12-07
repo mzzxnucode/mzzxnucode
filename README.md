@@ -29,6 +29,8 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 - 🚀 **Evolução constante:** Amo aprender, experimentar, desenvolver projetos e transformar conhecimento em soluções criativas.
 
 
+---
+
 <br clear="right"/>
 
 ## 🌸 Tecnologias e ferramentas
@@ -45,6 +47,8 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 </div>
 
 > **No momento:** fortalecendo meus conhecimentos em Angular, desenvolvimento front-end e versionamento com Git/GitHub.
+
+---
 
 ## 🌸 Projetos em destaque
 
