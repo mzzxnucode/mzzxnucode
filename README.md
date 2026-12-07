@@ -15,7 +15,7 @@
 
 ## 🌸 Sobre mim
 
-<img align="right" src="assets/avatar-principal.jpeg" width="260">
+<img align="right" src="assets/avatar-principal.png" width="260">
 
 Desde criança, sempre tive muita curiosidade pelo mundo da tecnologia. Gostava de jogos, de explorar o computador, descobrir coisas novas e entender como tudo funcionava por trás das telas. Com o tempo, essa curiosidade se transformou em interesse pela programação e pelo desenvolvimento web.
 
