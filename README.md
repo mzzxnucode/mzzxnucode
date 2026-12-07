@@ -1,4 +1,4 @@
-
+```html
 <div align="center">
 
 <img src="assets/banner-sakura-claro.jpeg" alt="Hello, word!" width="100%">
@@ -14,9 +14,9 @@
 
 ---
 
-<img align="right" src="assets/avatar-principal.jpeg" width="260">
-
 ## 🌸 Sobre mim
+
+<img align="right" src="assets/avatar-principal.jpeg" width="260">
 
 Desde criança, sempre tive muita curiosidade pelo mundo da tecnologia. Gostava de jogos, de explorar o computador, descobrir coisas novas e entender como tudo funcionava por trás das telas. Com o tempo, essa curiosidade se transformou em interesse pela programação e pelo desenvolvimento web.
 
@@ -24,15 +24,13 @@ Hoje, como estudante de Sistemas de Informação, estou aprofundando meus conhec
 
 Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafios e muito código!
 
-- 🎨 **Design & Estética:** Gosto muito da parte visual, da criatividade e de transformar ideias em interfaces bonitas e intuitivas.
 - 💻 **Desenvolvimento:** Explorando HTML, CSS, JavaScript e Angular, sempre buscando aprender novas tecnologias.
 - 🚀 **Evolução constante:** Amo aprender, experimentar, desenvolver projetos e transformar conhecimento em soluções criativas.
-
-
----
-
+- 🎨 **Design & Estética:** Gosto muito da parte visual, da criatividade e de transformar ideias em interfaces bonitas e intuitivas.
 
 <br clear="right"/>
+
+---
 
 ## 🌸 Tecnologias e ferramentas
 
@@ -51,17 +49,18 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 
 ---
 
-
 ## 🌸 Projetos em destaque
 
 Aqui vou reunir projetos acadêmicos, experimentos e aplicações que representem minha evolução como desenvolvedora.
 
 | Projeto | Sobre |
-|---|---|
+|:---:|:---|
 | 🌿 **Reveste** | Projeto de aplicação com foco em reutilização, doação e troca de roupas. |
 | 🌸 **Hello, word!** | Meu cantinho de apresentação, estudos e evolução na tecnologia. |
 
 *Em breve, mais projetos por aqui!*
+
+---
 
 ## 🌸 Vamos nos conectar?
 
@@ -72,3 +71,4 @@ Aqui vou reunir projetos acadêmicos, experimentos e aplicações que represente
 <sub>feito com ☕, código e flores de sakura 🌸</sub>
 
 </div>
+```
