@@ -46,17 +46,6 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 
 > **No momento:** fortalecendo meus conhecimentos em Angular, desenvolvimento front-end e versionamento com Git/GitHub.
 
-## 🌸 Um pouco do meu universo
-
-<img src="assets/setup-desenvolvimento.jpeg" width="100%">
-
-Gosto de interfaces com personalidade, detalhes bem pensados e projetos que tenham propósito. Minha identidade visual mistura referências japonesas vintage, cerejeiras (*sakura*), pixel art e uma paleta acolhedora.
-
-<div align="center">
-  <img src="assets/stickers-personagem.jpeg" width="48%">
-  <img src="assets/personagem-tech.jpeg" width="48%">
-</div>
-
 ## 🌸 Projetos em destaque
 
 Aqui vou reunir projetos acadêmicos, experimentos e aplicações que representem minha evolução como desenvolvedora.
@@ -73,8 +62,6 @@ Aqui vou reunir projetos acadêmicos, experimentos e aplicações que represente
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/MEU%20GITHUB-49332F?style=for-the-badge&logo=github&logoColor=F4EBDD)](https://github.com/mzzxnucode)
-
-<img src="assets/banner-sakura-escuro.jpeg" width="100%">
 
 <sub>feito com ☕, código e flores de sakura 🌸</sub>
 
