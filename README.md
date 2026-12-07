@@ -67,6 +67,6 @@ Aqui vou reunir projetos acadêmicos, experimentos e aplicações que represente
 
 [![GitHub](https://img.shields.io/badge/MEU%20GITHUB-49332F?style=for-the-badge&logo=github&logoColor=F4EBDD)](https://github.com/mzzxnucode)
 
-<sub>feito com ☕, código e flores de sakura 🌸</sub>
+<sub>feito com ☕, código e flores de sakura. 🌸</sub>
 
 </div>
