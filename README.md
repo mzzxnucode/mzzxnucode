@@ -44,22 +44,10 @@ Acredito que estou apenas no começo de uma jornada cheia de descobertas, desafi
 
 </div>
 
-> **No momento:** fortalecendo meus conhecimentos em Angular, desenvolvimento front-end e versionamento com Git/GitHub.
+> **No momento:** fortalecendo meus conhecimentos em Angular e desenvolvimento front-end.
 
 ---
 
-## 🌸 Projetos em destaque
-
-Aqui vou reunir projetos acadêmicos, experimentos e aplicações que representem minha evolução como desenvolvedora.
-
-| Projeto | Sobre |
-|:---:|:---|
-| 🌿 **Reveste** | Projeto de aplicação com foco em reutilização, doação e troca de roupas. |
-| 🌸 **Hello, word!** | Meu cantinho de apresentação, estudos e evolução na tecnologia. |
-
-*Em breve, mais projetos por aqui!*
-
----
 
 ## 🌸 Vamos nos conectar?
 
